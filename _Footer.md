@@ -13,3 +13,6 @@ if (CollectionUtils.isEmpty(batchTaskShades)) {
     ctl.countDown();
     continue;
 }
+@PropertySource(value = "file:${user.dir.conf}/application.properties")
+public class EnvironmentContext implements InitializingBean {
+
