@@ -15,4 +15,4 @@ if (CollectionUtils.isEmpty(batchTaskShades)) {
 }
 @PropertySource(value = "file:${user.dir.conf}/application.properties")
 public class EnvironmentContext implements InitializingBean {
-
+${user.dir.conf}  current work/project directory  configuration file 
